@@ -1,0 +1,5 @@
+mdb_PWMServo	KEYWORD1
+slew	        KEYWORD2
+startMove	    KEYWORD2
+continueMove	KEYWORD2
+moving	        KEYWORD2
