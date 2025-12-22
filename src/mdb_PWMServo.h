@@ -12,7 +12,7 @@ class mdb_PWMServo {
       void    startMove(float destination, int duration, int moveType);              // Start a move to a position in a period of time (moveType 0=Linear, 1=smooth(sinusoidal))
       void    startMove(float destination, int duration);                            // Start a move to a position in a period of time
 	  int     continueMove (Adafruit_PWMServoDriver pwm);                            // Continue a move to a position, returns the destination of this move (degrees)
-	  boolean moving();                                                              // True if moving, false if not.
+	  bool    moving();                                                              // True if moving, false if not.
 	  int     eStop(Adafruit_PWMServoDriver pwm);                                    // Sets moving flag to false, returns the stopping position (degrees)
    private:
       unsigned int posToPulseWidth(float position);                                  // internal function to calculate pulse width for a position
