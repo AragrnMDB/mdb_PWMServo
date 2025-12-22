@@ -26,10 +26,6 @@ There are six public functions available for your servo.
 
 ````
 
-## Note:
-
-The mdb_PWMServo library uses (depends on) the mdb_timer library.
-
 ## Remote repository
 
 The remote repository for this project is hosted on GitHub at the following address: https://github.com/AragrnMDB/mdb_PWMServo.   
